@@ -1,10 +1,20 @@
-.env
-__pycache__/
-*.py[cod]
+# Python
 .venv/
-venv/
-chroma_db/
-.chroma/
-.streamlit/
+__pycache__/
+*.pyc
 *.egg-info/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/
+
+# OS
 .DS_Store
+
+# Vector stores
+chroma_db*/
+**/chroma_db*/
